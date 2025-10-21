@@ -1,0 +1,33 @@
+{
+  "originHash" : "87c412fadff189fe6a2d5fdb34ddd607c2b6c257218da32208b8fe6984cb76b7",
+  "pins" : [
+    {
+      "identity" : "chatlayout",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ekazaev/ChatLayout.git",
+      "state" : {
+        "revision" : "c1c358e4214f04009bb32da61b4f343c3533df30",
+        "version" : "2.3.1"
+      }
+    },
+    {
+      "identity" : "kingfisher",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/onevcat/Kingfisher.git",
+      "state" : {
+        "revision" : "dd3c422ec3088404d6f7e8c905a8318b3de12d6f",
+        "version" : "8.6.0"
+      }
+    },
+    {
+      "identity" : "texture",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/angelocarasig/Texture.git",
+      "state" : {
+        "revision" : "716106690e3bfac90e18ab39f5f2c6e8018e34c9",
+        "version" : "3.2.0"
+      }
+    }
+  ],
+  "version" : 3
+}
